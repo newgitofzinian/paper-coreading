@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文协读"
+  short_description: "协读方法论文与综述，核查方法实验、路线比较与证据，复盘笔记并记录进度"
+  default_prompt: "请用 $paper-coreading 协读这篇论文，先给全文地图和核心结论，再由我选择深入部分。"
